@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Día de la Maestra, Miss Cristina!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Música de fondo -->
+    <audio id="bg-music" loop>
+        <source src="assets/music/Día del Maestro  tm - Gracias a Ti.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Intro de Carta / Sobre -->
+    <div id="envelope-overlay" class="envelope-overlay">
+        <div class="envelope-wrapper" onclick="openEnvelope()">
+            <div class="envelope">
+                <div class="envelope-flap" id="flap"></div>
+                <div class="heart-seal" id="seal">
+                    <div class="seal-circle">❤️</div>
+                </div>
+                <div class="envelope-body"></div>
+                <div class="letter-preview">
+                    <h3>Para:</h3>
+                    <h2>Miss Cristina</h2>
+                    <p>Toca para abrir ❤️</p>
+                </div>
+            </div>
+            <p class="click-hint">Toca la carta</p>
+        </div>
+    </div>
+    
+    <!-- Contenido Principal -->
+    <div id="main-content" class="hidden">
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="title">¡Feliz Día Miss Cristina!</h1>
+                <p class="subtitle">Tus niños te envían mucho amor y agradecimiento.</p>
+            </div>
+        </header>
+
+        <!-- Slider Section -->
+        <main id="album" class="album-section">
+            <div class="slideshow-container relative">
+                
+                <!-- Polaroid Atrás Izquierda -->
+                <div class="polaroid-bg left-bg animate-float-left" id="bg-polaroid-left">
+                    <div class="pencil-tag-bg">
+                        <svg viewBox="0 0 200 40" width="160" height="35">
+                            <path id="bg-pencil-left" d="M15,10 L160,10 L160,30 L15,30 Z" fill="#85C1E9" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M160,10 L190,20 L160,30 Z" fill="#F0B27A" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M180,16 L190,20 L180,24 Z" fill="#333" />
+                            <path d="M15,10 L30,10 L30,30 L15,30 Z" fill="#F1948A" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M30,10 L35,10 L35,30 L30,30 Z" fill="#BDC3C7" stroke="#7f8c8d" stroke-width="1"/>
+                            <text id="bg-name-left" x="97" y="26" font-family="'Dancing Script', cursive" font-size="26" fill="#333" text-anchor="middle">Lucas</text>
+                        </svg>
+                    </div>
+                    <div class="polaroid-img">
+                        <img id="bg-img-left" src="assets/kid3.png" alt="Foto">
+                    </div>
+                </div>
+
+                <!-- Polaroid Atrás Derecha -->
+                <div class="polaroid-bg right-bg animate-float-right" id="bg-polaroid-right">
+                    <div class="pencil-tag-bg">
+                        <svg viewBox="0 0 200 40" width="160" height="35">
+                            <path id="bg-pencil-right" d="M15,10 L160,10 L160,30 L15,30 Z" fill="#82E0AA" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M160,10 L190,20 L160,30 Z" fill="#F0B27A" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M180,16 L190,20 L180,24 Z" fill="#333" />
+                            <path d="M15,10 L30,10 L30,30 L15,30 Z" fill="#F1948A" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M30,10 L35,10 L35,30 L30,30 Z" fill="#BDC3C7" stroke="#7f8c8d" stroke-width="1"/>
+                            <text id="bg-name-right" x="97" y="26" font-family="'Dancing Script', cursive" font-size="26" fill="#333" text-anchor="middle">Valentina</text>
+                        </svg>
+                    </div>
+                    <div class="polaroid-img">
+                        <img id="bg-img-right" src="assets/kid2.png" alt="Foto">
+                    </div>
+                </div>
+
+                <!-- Polaroid Central Animada -->
+                <div class="polaroid animate-float main-polaroid" id="main-polaroid">
+                    <!-- Lápiz con nombre -->
+                    <div class="pencil-tag">
+                        <svg viewBox="0 0 200 40" width="220" height="45">
+                            <path id="pencil-body" d="M15,10 L160,10 L160,30 L15,30 Z" fill="#F4D03F" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M160,10 L190,20 L160,30 Z" fill="#F0B27A" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M180,16 L190,20 L180,24 Z" fill="#333" />
+                            <path id="pencil-eraser" d="M15,10 L30,10 L30,30 L15,30 Z" fill="#F1948A" stroke="#d4ac0d" stroke-width="1"/>
+                            <path d="M30,10 L35,10 L35,30 L30,30 Z" fill="#BDC3C7" stroke="#7f8c8d" stroke-width="1"/>
+                            <text id="slideshow-name" x="97" y="25" font-family="'Dancing Script', cursive" font-size="22" fill="#333" text-anchor="middle">Mateo</text>
+                        </svg>
+                    </div>
+                    <div class="polaroid-img">
+                        <img id="slideshow-img" src="assets/kid1.png" alt="Foto">
+                    </div>
+                    <div class="polaroid-caption" id="slideshow-caption">¡Gracias por enseñarme!</div>
+                </div>
+            </div> <!-- Cierra slideshow-container -->
+
+            <!-- Botón para ver video -->
+            <div style="text-align: center; margin-top: 1rem; margin-bottom: 2rem; position: relative; z-index: 20;">
+                <button class="btn-video" onclick="openVideoModal()">¡Mira tu sorpresita Miss! 🎬</button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>Hecho con ❤️ por <strong>Momentos Especiales</strong></p>
+                <div class="social-links">
+                    <a href="https://wa.me/51916098803" target="_blank">WhatsApp</a>
+                    <a href="https://momentos-regalos.netlify.app" target="_blank">Sitio Web</a>
+                    <a href="https://www.facebook.com/profile.php?id=61590400357013" target="_blank">Facebook</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal for Video -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content video-modal-content polaroid-modal">
+            <span class="close-modal" onclick="closeVideoModal()">&times;</span>
+            <div class="polaroid-img modal-video-container">
+                <video id="gift-video" controls poster="assets/photo1.png" class="modal-video">
+                    <source src="assets/video/YTDown_YouTube_Media_q6XTEAyVzGU_001_1080p.mp4" type="video/mp4">
+                    Tu navegador no soporta la etiqueta de video.
+                </video>
+            </div>
+            <div class="polaroid-caption" style="margin-top: 20px;">¡Con mucho amor, tus niños! ❤️</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
