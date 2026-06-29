@@ -32,9 +32,9 @@ function openEnvelope() {
 
 // --- SLIDESHOW LOGIC ---
 const playlistPhotos = [
-    { url: "assets/kid1.png", name: "Mateo", caption: "¡Gracias por enseñarme!", color: "#F4D03F" },
-    { url: "assets/kid2.png", name: "Valentina", caption: "Eres la mejor Miss", color: "#82E0AA" },
-    { url: "assets/kid3.png", name: "Lucas", caption: "Con mucho cariño", color: "#85C1E9" }
+    { url: "assets/kid1.webp", name: "Mateo", caption: "¡Gracias por enseñarme!", color: "#F4D03F" },
+    { url: "assets/kid2.webp", name: "Valentina", caption: "Eres la mejor Miss", color: "#82E0AA" },
+    { url: "assets/kid3.webp", name: "Lucas", caption: "Con mucho cariño", color: "#85C1E9" }
 ];
 
 let currentPhotoIndex = 0;
