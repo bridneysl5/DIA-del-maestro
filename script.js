@@ -32,9 +32,14 @@ function openEnvelope() {
 
 // --- SLIDESHOW LOGIC ---
 const playlistPhotos = [
-    { url: "assets/kid1.webp", name: "Mateo", caption: "¡Gracias por enseñarme!", color: "#F4D03F" },
-    { url: "assets/kid2.webp", name: "Valentina", caption: "Eres la mejor Miss", color: "#82E0AA" },
-    { url: "assets/kid3.webp", name: "Lucas", caption: "Con mucho cariño", color: "#85C1E9" }
+    { url: "assets/img/img1.jpeg", name: "Miss Vania", caption: "¡Gracias por enseñarme!", color: "#F4D03F" },
+    { url: "assets/img/img2.jpeg", name: "Miss Vania", caption: "Eres la mejor Miss", color: "#82E0AA" },
+    { url: "assets/img/img3.jpeg", name: "Miss Vania", caption: "Con mucho cariño", color: "#85C1E9" },
+    { url: "assets/img/img4.jpeg", name: "Miss Vania", caption: "¡Feliz día!", color: "#F1948A" },
+    { url: "assets/img/img5.jpeg", name: "Miss Vania", caption: "¡Gracias por enseñarme!", color: "#C39BD3" },
+    { url: "assets/img/img6.jpeg", name: "Miss Vania", caption: "Eres la mejor Miss", color: "#F8C471" },
+    { url: "assets/img/img7.jpeg", name: "Miss Vania", caption: "Con mucho cariño", color: "#73C6B6" },
+    { url: "assets/img/img8.jpeg", name: "Miss Vania", caption: "¡Feliz día!", color: "#85C1E9" }
 ];
 
 let currentPhotoIndex = 0;
@@ -90,39 +95,3 @@ function nextPhoto() {
         bgRight.style.opacity = '0.6';
     }, 500); // matches CSS transition
 }
-
-// --- VIDEO MODAL LOGIC ---
-const videoModal = document.getElementById("videoModal");
-const giftVideo = document.getElementById("gift-video");
-const bgMusic = document.getElementById("bg-music");
-
-function openVideoModal() {
-    videoModal.classList.add("show");
-    document.body.style.overflow = "hidden"; // Prevent scrolling
-    // Pause background music if playing so they can hear the video
-    if (!bgMusic.paused) {
-        bgMusic.pause();
-    }
-}
-
-function closeVideoModal() {
-    videoModal.classList.remove("show");
-    // Pause the video when closing the modal
-    giftVideo.pause();
-    document.body.style.overflow = "auto";
-    
-    // Fade out effect
-    setTimeout(() => {
-        if (!videoModal.classList.contains("show")) {
-            videoModal.style.display = "none";
-            setTimeout(() => { videoModal.style.display = ""; }, 50);
-        }
-    }, 300);
-}
-
-// Close modal when clicking outside the video
-videoModal.addEventListener("click", function(e) {
-    if (e.target === videoModal) {
-        closeVideoModal();
-    }
-});
